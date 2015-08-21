@@ -9,7 +9,6 @@ A: It is possible. std.port(local.ip) will give you the port number of the endpo
 
 ```
 sub vcl_recv {
-    std.log("port is: " + std.port(client.ip));
     if (std.port(local.ip) == 80 && req.http.host ~ "^(?i)example.com$") {
         set req.http.x-redir = "https://" + req.http.host + req.url;
         return(synth(850, "Moved permanently"));
