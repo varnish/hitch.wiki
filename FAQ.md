@@ -34,6 +34,6 @@ HTTP TLS traffic in front of a Varnish Cache server, you can set the HSTS
 response header in your VCL:
 ```
 sub vcl_deliver {
- 	set resp.http.Strict-Transport-Security = "max-age=31536000; includeSubDomains;";
+ 	set resp.http.Strict-Transport-Security = "max-age=31536000; includeSubDomains";
 }
 ```
