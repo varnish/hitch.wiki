@@ -23,3 +23,17 @@ sub vcl_synth {
     }
 }
 ```
+
+## HSTS with Hitch and Varnish
+
+Q: How can I set up [HSTS](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) with Hitch?
+
+A: Hitch is a so-called "dumb proxy", so any protocol-specific feature
+such as this will have to be handled elsewhere. With Hitch terminating
+HTTP TLS traffic in front of a Varnish Cache server, you can set the HSTS
+response header in your VCL:
+```
+sub vcl_deliver {
+ 	set resp.http.Strict-Transport-Security = "max-age=31536000; includeSubDomains;";
+}
+```
