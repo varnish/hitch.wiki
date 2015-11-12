@@ -9,5 +9,5 @@ Please note that we will not add features "just because." There should be a sign
 - Different backend based on NPN/ALPN headers. (2015-07-23) (issue #33)
 - A fork with a different TLS library. (2015-07-23)
 - Shared memory log as in Varnish. (hitchlog, hitchstat)
-  
+- Support for PROXYv2 in proxy-proxy mode (issue #11)
 
