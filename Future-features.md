@@ -6,7 +6,7 @@ Please note that we will not add features "just because." There should be a sign
 
 - Change/update the list of certificates while running. (2015-07-23)
 - Add support for OCSP stapling. (2015-07-23)
-- Different backend based on NPN/ALPN headers. (2015-07-23)
+- Different backend based on NPN/ALPN headers. (2015-07-23) (issue #33)
 - A fork with a different TLS library. (2015-07-23)
 - Shared memory log as in Varnish. (hitchlog, hitchstat)
   
