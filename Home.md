@@ -5,3 +5,12 @@ Welcome to the hitch wiki!
 Contributed content:
 * [systemd service definition](https://gist.github.com/lkarsten/59e0827ead63e41cf760)
 * [debian sysv init script](https://gist.github.com/lkarsten/a8fef62e8ead63d65660)
+
+Distribution:
+* [Fedora/EPEL](https://admin.fedoraproject.org/pkgdb/package/hitch/)
+* [Debian](https://packages.debian.org/source/stretch/hitch)
+
+Related blog posts:
+* https://fnord.no/posts/2015-11/letsencrypt/ (Added 2015-11-20)
+* http://ingvar.blog.redpill-linpro.com/2015/06/26/hitch-1-0-0-beta3-for-fedora-and-epel/ (Added 2015-11-20)
+
