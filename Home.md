@@ -9,6 +9,7 @@ Contributed content:
 Distribution/packaging links:
 * [Fedora/EPEL](https://admin.fedoraproject.org/pkgdb/package/hitch/)
 * [Debian](https://packages.debian.org/source/stretch/hitch)
+* [FreeBSD ports](https://www.freshports.org/security/hitch/)
 
 Related blog posts:
 * https://fnord.no/posts/2015-11/letsencrypt/ (Added 2015-11-20)
