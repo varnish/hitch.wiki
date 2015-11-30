@@ -1,4 +1,4 @@
-## Hitch or not.
+## Varnish: From Hitch or not.
 
 Q: Is it possible to identify in VCL if a request to Varnish came in through the proxy protocol port                      or the regular http interface? (this is to detect if a request came in through hitch or not)
 
