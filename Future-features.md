@@ -9,4 +9,6 @@ Please note that we will not add features "just because." There should be a sign
 - A fork with a different TLS library. (2015-07-23)
 - Shared memory log as in Varnish. (hitchlog, hitchstat)
 - Support for PROXYv2 in proxy-proxy mode (issue #11)
+- Look into the logging of failed handshakes, in particular handling of older pre-SNI clients (android < 2.3, windows xp, ...) (from T275)
+
 
