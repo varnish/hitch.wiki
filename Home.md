@@ -13,6 +13,6 @@ Distribution/packaging links:
 * [FreeBSD ports](https://www.freshports.org/security/hitch/)
 
 Related blog posts:
-* https://fnord.no/posts/2015-11/letsencrypt/ (Added 2015-11-20)
+* https://fnord.no/2015/11/12/letsencrypt/ (Added 2015-11-20)
 * http://ingvar.blog.redpill-linpro.com/2015/06/26/hitch-1-0-0-beta3-for-fedora-and-epel/ (Added 2015-11-20)
 
