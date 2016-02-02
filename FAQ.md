@@ -1,4 +1,8 @@
-## Varnish: From Hitch or not.
+## Q: Can I use Hitch with letsencrypt?
+
+A: Yes, most definitively. It is a bit cumbersome because v1.1.1 still requires the key, cert and dhparams in a single file, but at least the [ACME](https://github.com/hlandau/acme) client has native support for Hitch now.
+
+## Varnish: Request coming from Hitch or not?
 
 Q: Is it possible to identify in VCL if a request to Varnish came in through the proxy protocol port                      or the regular http interface? (this is to detect if a request came in through hitch or not)
 
