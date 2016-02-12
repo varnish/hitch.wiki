@@ -22,7 +22,7 @@ sub vcl_recv {
 sub vcl_synth {
     if (resp.status == 850) {
         set resp.http.Location = req.http.x-redir;
-        set resp.status = 302;
+        set resp.status = 301;
         return (deliver);
     }
 }
