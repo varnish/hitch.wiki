@@ -11,6 +11,6 @@ Please note that we will not add features "just because." There should be a sign
 - Shared memory log as in Varnish. (hitchlog, hitchstat)
 - Support for PROXYv2 in proxy-proxy mode (issue #11)
 - Look into the logging of failed handshakes, in particular handling of older pre-SNI clients (android < 2.3, windows xp, ...) (from T275)
-- Support includeding other files in configuration file. (from T274)
+- Support includding other files in configuration file. (from T274)
 
 
