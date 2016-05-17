@@ -12,6 +12,8 @@ A: It is possible. std.port(local.ip) will give you the port number of the endpo
 ## Redirect Varnish HTTP clients to HTTPS
 
 ```
+import std;
+
 sub vcl_recv {
     if (std.port(local.ip) == 80 && req.http.host ~ "^(?i)example.com$") {
         set req.http.x-redir = "https://" + req.http.host + req.url;
