@@ -15,4 +15,4 @@ Distribution/packaging links:
 Related blog posts:
 * https://fnord.no/2015/11/12/letsencrypt/ (Added 2015-11-20)
 * http://ingvar.blog.redpill-linpro.com/2015/06/26/hitch-1-0-0-beta3-for-fedora-and-epel/ (Added 2015-11-20)
-
+* http://blog.widodh.nl/2016/05/hitch-tls-proxy-performance-with-15k-certificates/ (Added 2016-05-31)
