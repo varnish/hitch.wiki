@@ -11,7 +11,7 @@ Distribution/packaging links:
 * [Fedora/EPEL](https://admin.fedoraproject.org/pkgdb/package/hitch/)
 * [Debian](https://packages.debian.org/source/stretch/hitch)
 * [FreeBSD ports](https://www.freshports.org/security/hitch/)
-* [Homebrew formula (currently unofficial)](https://gist.github.com/steakknife/2c87f91a58a8ef29ee51459e9dd7c917)
+* [Homebrew formula](https://gist.github.com/steakknife/2c87f91a58a8ef29ee51459e9dd7c917) currently unofficial
 
 Related blog posts:
 * https://fnord.no/2015/11/12/letsencrypt/ (Added 2015-11-20)
