@@ -9,7 +9,7 @@ Contributed content:
 
 Distribution/packaging links:
 * [Fedora/EPEL](https://admin.fedoraproject.org/pkgdb/package/hitch/) ([repo availability](https://bodhi.fedoraproject.org/updates/?packages=hitch))
-* [Debian](https://packages.debian.org/source/stretch/hitch) (repo/version [availability](https://anonscm.debian.org/cgit/collab-maint/hitch.git/))
+* [Debian](https://packages.debian.org/source/stretch/hitch) (packaging [gitrepo](https://anonscm.debian.org/cgit/collab-maint/hitch.git/))
 * [FreeBSD ports](https://www.freshports.org/security/hitch/)
 * [Homebrew formula](https://gist.github.com/steakknife/2c87f91a58a8ef29ee51459e9dd7c917) currently unofficial
 
