@@ -1,6 +1,7 @@
 Welcome to the hitch wiki!
 
 * [Frequently Asked Questions (FAQ)](FAQ)
+* [Platform notes](Platform notes)
 
 Contributed content:
 * [systemd service definition](https://gist.github.com/lkarsten/59e0827ead63e41cf760)
@@ -12,6 +13,7 @@ Distribution/packaging links:
 * [Debian](https://packages.debian.org/source/stretch/hitch) (packaging [gitrepo](https://anonscm.debian.org/cgit/collab-maint/hitch.git/))
 * [FreeBSD ports](https://www.freshports.org/security/hitch/)
 * [Homebrew formula](https://gist.github.com/steakknife/2c87f91a58a8ef29ee51459e9dd7c917) currently unofficial
+
 
 Related blog posts:
 * https://fnord.no/2015/11/12/letsencrypt/ (Added 2015-11-20)
