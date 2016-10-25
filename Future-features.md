@@ -4,6 +4,7 @@ New entries should be added to the list with the current date, and an explanatio
 
 Please note that we will not add features "just because." There should be a significant use case for it, and you _must_ be able to test the feature on production traffic for us when it is done.
 
+- Multiple frontend and backend. Only one proxy can be defined, for example :8081 to localhost:1937. For our product we need to have at least one more - 4005 to localhost:8088.(2016-10-25)
 - Wishlist: Multiple backends per SNI name matched by wildcard cert. (2016-07-08, issue #86)
 - Add support for external dh-params for easier rotation. (2016-03-01) (see issue #61)
 - Add support for RFC5077 session tickets (2016-03-01) (see issue #16)
