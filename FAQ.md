@@ -17,14 +17,13 @@ import std;
 sub vcl_recv {
     if (std.port(local.ip) == 80 && req.http.host ~ "^(?i)example.com$") {
         set req.http.x-redir = "https://" + req.http.host + req.url;
-        return(synth(850, "Moved permanently"));
+        return(synth(301);
     }
 }
 
 sub vcl_synth {
-    if (resp.status == 850) {
+    if (resp.status == 301) {
         set resp.http.Location = req.http.x-redir;
-        set resp.status = 301;
         return (deliver);
     }
 }
