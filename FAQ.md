@@ -17,7 +17,7 @@ import std;
 sub vcl_recv {
     if (std.port(local.ip) == 80 && req.http.host ~ "^(?i)example.com$") {
         set req.http.x-redir = "https://" + req.http.host + req.url;
-        return(synth(301);
+        return(synth(301));
     }
 }
 
