@@ -10,7 +10,7 @@ A: It is possible. std.port(local.ip) will give you the port number of the endpo
 
 
 ## Redirect Varnish HTTP clients to HTTPS
-
+Assuming you have Varnish set up with a command line looking something like the following, with separate listen endpoints for HTTP (:80) and PROXY (:6081): ``-a :80 -a 127.0.0.1:6081,proxy``.
 ```
 import std;
 
