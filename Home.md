@@ -14,6 +14,7 @@ Distribution/packaging links:
 * [FreeBSD ports](https://www.freshports.org/security/hitch/)
 * [Homebrew formula](https://gist.github.com/steakknife/2c87f91a58a8ef29ee51459e9dd7c917) currently unofficial
 * [Gentoo Ebuild](https://github.com/sigmoidal/gentoo-overlay/tree/master/net-proxy/hitch) unofficial ebuild at [sigmoid overlay](https://github.com/sigmoidal/gentoo-overlay)
+* [Ubuntu PPA](https://launchpad.net/~lasse-karstensen/+archive/ubuntu/hitch) aiming for latest hitch on latest ubuntu.
 
 Related blog posts:
 * https://fnord.no/2015/11/12/letsencrypt/ (Added 2015-11-20)
