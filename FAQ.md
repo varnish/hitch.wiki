@@ -1,4 +1,4 @@
-## Q: Can I use Hitch with letsencrypt?
+## Q: Can I use Hitch with Let's Encrypt?
 
 A: Yes, most definitively. It is a bit cumbersome because v1.1.1 still requires the key, cert and dhparams in a single file, but at least the [ACME](https://github.com/hlandau/acme) client has native support for Hitch now.
 
@@ -7,6 +7,18 @@ A: Yes, most definitively. It is a bit cumbersome because v1.1.1 still requires 
 Q: Is it possible to identify in VCL if a request to Varnish came in through the proxy protocol port                      or the regular http interface? (this is to detect if a request came in through hitch or not)
 
 A: It is possible. std.port(local.ip) will give you the port number of the endpoint the request came in through. Compare that to the port number where you have PROXY listening.
+
+## Set X-Forwarded-Proto in Varnish
+
+Many backend applications require a HTTPS hint in X-Forwarded-Proto when making links to itself. Since Hitch does not know HTTP, this needs to be set in Varnish based on the connection parameters.
+
+```
+sub vcl_recv {
+        if ((std.port(local.ip) == 6086) && (std.port(server.ip) == 443)) {
+                set req.http.X-Forwarded-Proto = "https";
+        }
+}
+```
 
 
 ## Redirect Varnish HTTP clients to HTTPS
