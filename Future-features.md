@@ -16,4 +16,4 @@ Please note that we will not add features "just because." There should be a sign
 - Look into the logging of failed handshakes, in particular handling of older pre-SNI clients (android < 2.3, windows xp, ...) (from T275)
 - Support including other files in configuration file. (from T274)
 - Support for dynamic TLS record sizing to optimize performance and page load (see issue #29 and https://www.igvita.com/2013/10/24/optimizing-tls-record-size-and-buffering-latency/)
-
+- Support for Unix domain sockets at least on the backend side (issue #257)
