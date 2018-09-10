@@ -16,6 +16,7 @@ Distribution/packaging links:
 * [Gentoo Ebuild](https://github.com/sigmoidal/gentoo-overlay/tree/master/net-proxy/hitch) unofficial ebuild at [sigmoid overlay](https://github.com/sigmoidal/gentoo-overlay)
 * [Ubuntu PPA](https://launchpad.net/~lasse-karstensen/+archive/ubuntu/hitch) aiming for latest hitch on latest ubuntu.
 * [OpenBSD ports](http://openports.se/security/hitch)
+* [Arch Linux](https://aur.archlinux.org/packages/hitch-git/)
 
 Related blog posts:
 * https://fnord.no/2015/11/12/letsencrypt/ (Added 2015-11-20)
