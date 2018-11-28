@@ -54,3 +54,11 @@ sub vcl_deliver {
  	set resp.http.Strict-Transport-Security = "max-age=31536000; includeSubDomains";
 }
 ```
+
+## Unable to connect
+
+Q: Sometimes I'm unable to connect to Hitch, what's happening?
+
+A: It can be hard to tell without a better understanding of your overall system, you may be running into configurable limits.
+
+See [#274](https://github.com/varnish/hitch/issues/274) for example.
